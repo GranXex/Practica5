@@ -1,4 +1,3 @@
-import java.awt.*;
 import java.awt.geom.*;
 
 /**
@@ -172,8 +171,7 @@ public class Circle
     {
         if(isVisible) {
             Canvas canvas = Canvas.getCanvas();
-            canvas.draw(this, color, new Ellipse2D.Double(xPosition, yPosition, 
-                                                          diameter, diameter));
+            canvas.draw(this, color, new Ellipse2D.Double(xPosition, yPosition, diameter, diameter));
             canvas.wait(10);
         }
     }
